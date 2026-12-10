@@ -1,0 +1,114 @@
+{
+  "apple scab": {
+    "pv": "Apple___Apple_scab",
+    "pd": "Apple Scab Leaf"
+  },
+  "apple": {
+    "pv": "Apple___healthy",
+    "pd": "Apple leaf"
+  },
+  "apple rust": {
+    "pv": "Apple___Cedar_apple_rust",
+    "pd": "Apple rust leaf"
+  },
+  "bell pepper": {
+    "pv": "Pepper,_bell___healthy",
+    "pd": "Bell_pepper leaf"
+  },
+  "bell pepper spot": {
+    "pv": "Pepper,_bell___Bacterial_spot",
+    "pd": "Bell_pepper leaf spot"
+  },
+  "blueberry": {
+    "pv": "Blueberry___healthy",
+    "pd": "Blueberry leaf"
+  },
+  "cherry": {
+    "pv": "Cherry_(including_sour)___healthy",
+    "pd": "Cherry leaf"
+  },
+  "corn gray spot": {
+    "pv": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "pd": "Corn Gray leaf spot"
+  },
+  "blight corn": {
+    "pv": "Corn_(maize)___Northern_Leaf_Blight",
+    "pd": "Corn leaf blight"
+  },
+  "corn rust": {
+    "pv": "Corn_(maize)___Common_rust_",
+    "pd": "Corn rust leaf"
+  },
+  "peach": {
+    "pv": "Peach___healthy",
+    "pd": "Peach leaf"
+  },
+  "blight early potato": {
+    "pv": "Potato___Early_blight",
+    "pd": "Potato leaf early blight"
+  },
+  "blight late potato": {
+    "pv": "Potato___Late_blight",
+    "pd": "Potato leaf late blight"
+  },
+  "raspberry": {
+    "pv": "Raspberry___healthy",
+    "pd": "Raspberry leaf"
+  },
+  "soybean": {
+    "pv": "Soybean___healthy",
+    "pd": "Soyabean leaf"
+  },
+  "mildew powdery squash": {
+    "pv": "Squash___Powdery_mildew",
+    "pd": "Squash Powdery mildew leaf"
+  },
+  "strawberry": {
+    "pv": "Strawberry___healthy",
+    "pd": "Strawberry leaf"
+  },
+  "blight early tomato": {
+    "pv": "Tomato___Early_blight",
+    "pd": "Tomato Early blight leaf"
+  },
+  "septoria spot tomato": {
+    "pv": "Tomato___Septoria_leaf_spot",
+    "pd": "Tomato Septoria leaf spot"
+  },
+  "tomato": {
+    "pv": "Tomato___healthy",
+    "pd": "Tomato leaf"
+  },
+  "bacterial spot tomato": {
+    "pv": "Tomato___Bacterial_spot",
+    "pd": "Tomato leaf bacterial spot"
+  },
+  "blight late tomato": {
+    "pv": "Tomato___Late_blight",
+    "pd": "Tomato leaf late blight"
+  },
+  "mosaic tomato viru": {
+    "pv": "Tomato___Tomato_mosaic_virus",
+    "pd": "Tomato leaf mosaic virus"
+  },
+  "tomato viru yellow": {
+    "pv": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "pd": "Tomato leaf yellow virus"
+  },
+  "mold tomato": {
+    "pv": "Tomato___Leaf_Mold",
+    "pd": "Tomato mold leaf"
+  },
+  "mite spider tomato": {
+    "pv": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "pd": "Tomato two spotted spider mites leaf"
+  },
+  "grape": {
+    "pv": "Grape___healthy",
+    "pd": "grape leaf"
+  },
+  "black grape rot": {
+    "pv": "Grape___Black_rot",
+    "pd": "grape leaf black rot"
+  }
+}

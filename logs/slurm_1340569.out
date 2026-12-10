@@ -1,0 +1,4 @@
+Job 1340569 on gpu001.lawrence started शनि दिसम्बर  5 04:05:57 CST 2026 running 03_phase3_n2.ipynb
+[NbConvertApp] Converting notebook 03_phase3_n2.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+slurmstepd: error: *** JOB 1340569 ON gpu001 CANCELLED AT 2026-12-05T16:06:25 DUE TO TIME LIMIT ***

@@ -1,0 +1,5 @@
+Job 1340938 on gpu001.lawrence started सोम दिसम्बर  7 01:19:30 CST 2026 running 03_phase3_n3.ipynb
+[NbConvertApp] Converting notebook 03_phase3_n3.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 5123 bytes to run_1340938_03_phase3_n3.ipynb
+Finished सोम दिसम्बर  7 01:19:46 CST 2026
