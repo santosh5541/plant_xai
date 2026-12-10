@@ -1,0 +1,17 @@
+# Python 3.11.9, NVIDIA Tesla V100 (CUDA 12.1)
+# Install PyTorch first:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+timm
+captum
+grad-cam
+imagehash
+scikit-image
+scikit-learn
+scipy
+opencv-python-headless
+pandas
+matplotlib
+nbconvert
+jupyter
